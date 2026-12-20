@@ -1,0 +1,13 @@
+To: Data Manager | Subject: Jul-Sep 2026 applications
+
+I cleaned 1,206 rows to 1,200: removed 6 exact duplicates, standardised label case ("On-site"), kept 15 blank sources as "unknown" (excluded from rankings).
+
+1. Referral gives the most hires: 10.7 per 100 (13/121), then email 8.1. The gap is not reliable (p=0.53). It does not hold by role. Among groups with 20+ applications the leaders are: Data search (7.4); Design search (10.6); Finance search (2.9); Marketing email (15.4); Operations search (5.8); Software email (11.4). Referral tops Design and Marketing only on 13 and 18 applications.
+
+2. Finishing all 4 steps: 48.4% shortlisted vs 9.3% otherwise, +39.1 points. Association, not proof of cause.
+
+3. Paid roles: median first reply 3 days, 13.1% no reply. Unpaid: 7 days, 29.6%. The gap is large and consistent in every role, so act on it.
+
+Recommendation: set a 5-day reply target for unpaid roles and report it weekly. Run a referral test in Marketing and Design, judged on hires per 100 with a minimum sample.
+
+Do not trust: "no reply" (no extract date or follow-up window, so recent applications may still be pending); small role/source cells; synthetic data.
